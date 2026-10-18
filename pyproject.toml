@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "renomeia-nf"
+version = "0.1.0"
+description = "Rename Brazilian invoice and payment slip PDFs by their content."
+requires-python = ">=3.9"
+dependencies = ["pypdf"]
+
+[project.optional-dependencies]
+test = ["pytest", "reportlab"]
+
+[project.scripts]
+renomeia-nf = "renomeia_nf.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["renomeia_nf*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
