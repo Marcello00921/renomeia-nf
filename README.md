@@ -145,8 +145,6 @@ the extra test file and this section were done with a second coding agent
 
 Every number above was measured on the run, not taken from Codex's own summary.
 
-Written up in Portuguese for Brazilian developers: [Claude Code field guide (PT-BR)](https://guia.agrodocai.com.br/).
-
 ## License
 
 MIT; see [LICENSE](LICENSE).
